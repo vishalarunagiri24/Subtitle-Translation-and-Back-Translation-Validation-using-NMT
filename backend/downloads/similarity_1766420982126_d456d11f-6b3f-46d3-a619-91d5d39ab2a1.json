@@ -1,0 +1,81 @@
+{
+  "summary": {
+    "num_lines": 9,
+    "average_similarity": 0.989,
+    "threshold": 0.7
+  },
+  "report": [
+    {
+      "index": 1,
+      "original": "Welcome to the Example Subtitle File!",
+      "translated": "Bienvenue dans le fichier de sous-titres Exemple!",
+      "back_translated": "Welcome to the Subtitle File Example!",
+      "similarity": 0.975,
+      "reading_speed_ok": true
+    },
+    {
+      "index": 2,
+      "original": "This is a demonstration of SRT subtitles.",
+      "translated": "Ceci est une démonstration de sous-titres SRT.",
+      "back_translated": "This is a demonstration of SRT subtitles.",
+      "similarity": 1.0,
+      "reading_speed_ok": true
+    },
+    {
+      "index": 3,
+      "original": "You can use SRT files to add subtitles to your videos.",
+      "translated": "Vous pouvez utiliser des fichiers SRT pour ajouter des sous-titres à vos vidéos.",
+      "back_translated": "You can use SRT files to add subtitles to your videos.",
+      "similarity": 1.0,
+      "reading_speed_ok": true
+    },
+    {
+      "index": 4,
+      "original": "Each subtitle entry consists of a number, a timecode,\nand the subtitle text.",
+      "translated": "Chaque entrée de sous-titres se compose d'un numéro, d'un timecode et du texte du sous-titre.",
+      "back_translated": "Each subtitle entry consists of a number, a timecode and the text of the subtitle.",
+      "similarity": 0.997,
+      "reading_speed_ok": true
+    },
+    {
+      "index": 5,
+      "original": "The timecode format is hours:minutes:seconds,milliseconds.",
+      "translated": "Le format du timecode est heures:minutes:secondes,millisecondes.",
+      "back_translated": "The timecode format is hours:minutes:seconds,milliseconds.",
+      "similarity": 1.0,
+      "reading_speed_ok": true
+    },
+    {
+      "index": 6,
+      "original": "You can adjust the timing to match your video.",
+      "translated": "Vous pouvez ajuster le timing pour correspondre à votre vidéo.",
+      "back_translated": "You can adjust the timing to match your video.",
+      "similarity": 1.0,
+      "reading_speed_ok": true
+    },
+    {
+      "index": 7,
+      "original": "Make sure the subtitle text is clear and readable.",
+      "translated": "Assurez-vous que le texte du sous-titre est clair et lisible.",
+      "back_translated": "Make sure the text of the subtitle is clear and legible.",
+      "similarity": 0.931,
+      "reading_speed_ok": true
+    },
+    {
+      "index": 8,
+      "original": "And that's how you create an SRT subtitle file!",
+      "translated": "Et c'est ainsi que vous créez un fichier sous-titre SRT!",
+      "back_translated": "And that's how you create a SRT subtitle file!",
+      "similarity": 1.0,
+      "reading_speed_ok": true
+    },
+    {
+      "index": 9,
+      "original": "Enjoy adding subtitles to your videos!",
+      "translated": "Profitez d'ajouter des sous-titres à vos vidéos!",
+      "back_translated": "Enjoy adding subtitles to your videos!",
+      "similarity": 1.0,
+      "reading_speed_ok": true
+    }
+  ]
+}

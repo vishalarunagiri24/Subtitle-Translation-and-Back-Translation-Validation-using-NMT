@@ -1,0 +1,9 @@
+torch
+transformers
+sentence-transformers
+pysrt
+tqdm
+langdetect
+sentencepiece
+sacremoses
+hf_xet

@@ -1,0 +1,36 @@
+1
+00:00:00,000 --> 00:00:02,500
+Bienvenue dans le fichier de sous-titres Exemple!
+
+2
+00:00:03,000 --> 00:00:06,000
+Ceci est une démonstration de sous-titres SRT.
+
+3
+00:00:07,000 --> 00:00:10,500
+Vous pouvez utiliser des fichiers SRT pour ajouter des sous-titres à vos vidéos.
+
+4
+00:00:12,000 --> 00:00:15,000
+Chaque entrée de sous-titres se compose d'un numéro, d'un timecode et du texte du sous-titre.
+
+5
+00:00:16,000 --> 00:00:20,000
+Le format du timecode est heures:minutes:secondes,millisecondes.
+
+6
+00:00:21,000 --> 00:00:25,000
+Vous pouvez ajuster le timing pour correspondre à votre vidéo.
+
+7
+00:00:26,000 --> 00:00:30,000
+Assurez-vous que le texte du sous-titre est clair et lisible.
+
+8
+00:00:31,000 --> 00:00:35,000
+Et c'est ainsi que vous créez un fichier sous-titre SRT!
+
+9
+00:00:36,000 --> 00:00:40,000
+Profitez d'ajouter des sous-titres à vos vidéos!
+

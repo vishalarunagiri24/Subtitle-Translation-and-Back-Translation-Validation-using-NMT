@@ -1,0 +1,47 @@
+[
+  {
+    "index": 1,
+    "original": "Welcome to the Example Subtitle File!",
+    "translated": "Bienvenue dans le fichier de sous-titres Exemple!"
+  },
+  {
+    "index": 2,
+    "original": "This is a demonstration of SRT subtitles.",
+    "translated": "Ceci est une démonstration de sous-titres SRT."
+  },
+  {
+    "index": 3,
+    "original": "You can use SRT files to add subtitles to your videos.",
+    "translated": "Vous pouvez utiliser des fichiers SRT pour ajouter des sous-titres à vos vidéos."
+  },
+  {
+    "index": 4,
+    "original": "Each subtitle entry consists of a number, a timecode,\nand the subtitle text.",
+    "translated": "Chaque entrée de sous-titres se compose d'un numéro, d'un timecode et du texte du sous-titre."
+  },
+  {
+    "index": 5,
+    "original": "The timecode format is hours:minutes:seconds,milliseconds.",
+    "translated": "Le format du timecode est heures:minutes:secondes,millisecondes."
+  },
+  {
+    "index": 6,
+    "original": "You can adjust the timing to match your video.",
+    "translated": "Vous pouvez ajuster le timing pour correspondre à votre vidéo."
+  },
+  {
+    "index": 7,
+    "original": "Make sure the subtitle text is clear and readable.",
+    "translated": "Assurez-vous que le texte du sous-titre est clair et lisible."
+  },
+  {
+    "index": 8,
+    "original": "And that's how you create an SRT subtitle file!",
+    "translated": "Et c'est ainsi que vous créez un fichier sous-titre SRT!"
+  },
+  {
+    "index": 9,
+    "original": "Enjoy adding subtitles to your videos!",
+    "translated": "Profitez d'ajouter des sous-titres à vos vidéos!"
+  }
+]
